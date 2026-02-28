@@ -1,0 +1,38 @@
+# config.yaml
+
+app:
+  name: StudentManagementSystem
+  version: 1.0
+  environment: development
+
+server:
+  host: localhost
+  port: 8080
+  debug: true
+
+database:
+  type: mongodb
+  host: 127.0.0.1
+  port: 27017
+  name: kjc
+  username: admin
+  password: admin123
+
+students:
+  - roll_no: 101
+    name: Alice
+    dept: CS
+    marks: 85
+    subjects:
+      - AI
+      - DBMS
+    gender: F
+
+  - roll_no: 102
+    name: Bob
+    dept: IT
+    marks: 75
+    subjects:
+      - Java
+      - Networks
+    gender: M
